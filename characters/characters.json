@@ -1,0 +1,48 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "name": "Человек-паук",
+      "description": "Питер Паркер — подросток, получивший сверхспособности после укуса радиоактивного паука: сила, скорость и ловкость, а также умение цепляться за стены и выпускать паутину.",
+      "modified": "2020-07-21",
+      "thumbnail": "https://images.unsplash.com/photo-1535666669446-e1390c5d6a71?w=300",
+      "comics": [
+        { "id": 1, "name": "Spider-Man: 101 Ways to End the Clone Saga (1997) #1" },
+        { "id": 2, "name": "The Amazing Spider-Man (1963) #1" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Железный человек",
+      "description": "Тони Старк — гениальный инженер и миллиардер, который сконструировал высокотехнологичный костюм брони и стал супергероем Железным человеком.",
+      "modified": "2020-06-15",
+      "thumbnail": "https://images.unsplash.com/photo-1518384944179-40c9c5a08a45?w=300",
+      "comics": [
+        { "id": 3, "name": "Tales of Suspense (1959) #39" },
+        { "id": 4, "name": "Iron Man (1968) #1" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Капитан Америка",
+      "description": "Стив Роджерс — обычный солдат, получивший сверхспособности в рамках секретной программы «Супер-солдат» и ставший символом свободы.",
+      "modified": "2020-02-10",
+      "thumbnail": "https://images.unsplash.com/photo-1506466010722-395aa2bef877?w=300",
+      "comics": [
+        { "id": 5, "name": "Captain America Comics (1941) #1" },
+        { "id": 6, "name": "Captain America (1968) #100" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Халк",
+      "description": "Брюс Бэннер — учёный, чей эксперимент с гамма-излучением превратил его в гигантского зелёного Халка с почти неуязвимой кожей и огромной силой.",
+      "modified": "2020-04-08",
+      "thumbnail": "https://images.unsplash.com/photo-1596750117920-c253868b3e3c?w=300",
+      "comics": [
+        { "id": 7, "name": "The Incredible Hulk (1962) #1" },
+        { "id": 8, "name": "The Immortal Hulk (2018) #1" }
+      ]
+    }
+  ]
+}
